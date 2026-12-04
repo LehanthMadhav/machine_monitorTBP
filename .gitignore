@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Machine-specific calibration and generated monitoring data
+MachineHealthMonitor/machine_profile*.json
+MachineHealthMonitor/monitoring_log.csv
+
+# Local configuration and logs
+.streamlit/secrets.toml
+*.log
